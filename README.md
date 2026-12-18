@@ -152,7 +152,7 @@ echo "Transforming ideas into scalable systems."
 <div align="center">
 
 <img width="35%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhil96477&layout=donut&hide_border=true&bg_color=050505&title_color=C8FF00&text_color=a1a1aa&langs_count=8" />
-<img width="63%" src="https://github-readme-activity-graph.vercel.app/graph?username=akhil96477&bg_color=050505&color=C8FF00&line=C8FF00&point=ffffff&area=true&area_color=111111&hide_border=true&custom_title=🔥%20Contribution%20Timeline" />
+<img width="63%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=akhil96477&bg_color=050505&color=C8FF00&line=C8FF00&point=ffffff&area=true&area_color=111111&hide_border=true&custom_title=%F0%9F%94%A5%20Contribution%20Timeline" />
 
 </div>
 
@@ -186,7 +186,7 @@ echo "Transforming ideas into scalable systems."
   <img height="40" src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=C8FF00" />
 </a>
 &nbsp;
-<a href="https://linkedin.com/in/">
+<a href="https://www.linkedin.com/in/akhil-davula">
   <img height="40" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=C8FF00" />
 </a>
 
